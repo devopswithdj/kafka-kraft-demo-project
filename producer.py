@@ -17,7 +17,7 @@ def delivery_report(err, msg):
 
 order = {
     'order_id': str(uuid.uuid4()),
-    'user': "dj",
+    'user': "dhanu",
     'items': [
         {'item_id': 1, 'quantity': 2},
         {'item_id': 2, 'quantity': 1}
